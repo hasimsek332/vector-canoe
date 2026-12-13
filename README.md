@@ -129,3 +129,4 @@ The .blf format is binary and stores more metadata, while .asc is a plain text f
 Vector CANoe is a commercial product of Vector Informatik GmbH. CAN, LIN and FlexRay are specifications maintained by their respective organizations. Windows is a trademark of Microsoft Corporation. All product names are used for identification only.
 
 <!-- m:c7f7370279 -->
+
